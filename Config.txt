@@ -1,1 +1,1 @@
-vless://d6d2a1b6-7afe-46a7-942c-b564e35a58d3@194.156.26.253:443?encryption=none&host=black-feather-18e2.vpnansart.workers.dev&path=%2Ffa69d72a&security=tls&sni=black-feather-18e2.vpnansart.workers.dev&type=ws#Worker
+ss://2022-blake3-aes-128-gcm:6PGTjXg985UybHgJpwG%2FDA==%3AS1xERxdsf3k%2FkEHiU5ArNw==@162.217.249.86:24863#SS2022
